@@ -13,6 +13,15 @@ export default defineConfig({
             return undefined;
           }
 
+          if (
+            id.includes('/react/') ||
+            id.includes('\\react\\') ||
+            id.includes('/react-dom/') ||
+            id.includes('\\react-dom\\')
+          ) {
+            return 'react-vendor';
+          }
+
           if (id.includes('three') || id.includes('@react-three/fiber')) {
             return 'three-vendor';
           }
