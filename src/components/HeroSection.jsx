@@ -1,4 +1,4 @@
-import { Suspense, lazy } from 'react';
+import { Suspense, lazy, useEffect, useState } from 'react';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import Reveal from './Reveal';
 import InteractiveSurface from './InteractiveSurface';
@@ -17,7 +17,28 @@ function SceneFallback() {
   );
 }
 
+function useEnhancedScene() {
+  const [enabled, setEnabled] = useState(false);
+
+  useEffect(() => {
+    const mediaQuery = window.matchMedia('(min-width: 768px) and (prefers-reduced-motion: no-preference)');
+    const updatePreference = () => {
+      const saveData = window.navigator.connection?.saveData === true;
+      setEnabled(mediaQuery.matches && !saveData);
+    };
+
+    updatePreference();
+    mediaQuery.addEventListener('change', updatePreference);
+
+    return () => mediaQuery.removeEventListener('change', updatePreference);
+  }, []);
+
+  return enabled;
+}
+
 export default function HeroSection({ hero, visualDirection, ui }) {
+  const enhancedScene = useEnhancedScene();
+
   return (
     <section id="top" className="relative overflow-hidden pb-20 pt-28 sm:pb-28 sm:pt-32 lg:pb-36 lg:pt-36">
       <div className="section-shell">
@@ -65,9 +86,13 @@ export default function HeroSection({ hero, visualDirection, ui }) {
             <div className="panel min-h-[32rem] p-4 sm:p-5">
               <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(120,114,255,0.18),transparent_45%),linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0))]" />
               <div className="relative h-[20rem] overflow-hidden rounded-[1.7rem] border border-white/10 bg-[linear-gradient(180deg,rgba(11,18,38,0.96),rgba(7,11,24,0.86))] shadow-glow sm:h-[23rem]">
-                <Suspense fallback={<SceneFallback />}>
-                  <SceneCanvas />
-                </Suspense>
+                {enhancedScene ? (
+                  <Suspense fallback={<SceneFallback />}>
+                    <SceneCanvas />
+                  </Suspense>
+                ) : (
+                  <SceneFallback />
+                )}
                 <div className="scene-ui">
                   <div className="scene-badge">
                     <span className="scene-badge-dot" />

@@ -10,14 +10,18 @@ const languageOptions = [
 
 const portfolioEn = {
   meta: {
-    title: 'Regy | Microsoft 365 & Power Platform Team Lead',
+    title: 'Regina Rodríguez | Microsoft 365 Solutions Developer',
     description:
-      'Microsoft 365 and Power Platform Team Lead focused on SharePoint and applied AI through Copilot, agents, reusable assets and accelerators.'
+      'Microsoft 365 Solutions Developer specialising in SharePoint Online, Power Platform, solution design and applied AI.'
   },
   ui: {
+    skipToContent: 'Skip to content',
     header: {
       brandTagline: 'Microsoft 365 / Modern Work',
       contactCta: "Let's talk",
+      navigationLabel: 'Primary navigation',
+      openMenuLabel: 'Open menu',
+      closeMenuLabel: 'Close menu',
       language: {
         label: 'Language',
         options: languageOptions
@@ -30,22 +34,37 @@ const portfolioEn = {
     },
     sections: {
       about: 'Professional Profile',
-      skills: 'Capabilities',
-      value: 'Why This Profile'
+      skills: 'Capabilities'
     },
     experience: {
       eyebrow: 'Experience',
       introEyebrow: 'What this translates into',
       introStatement:
-        'Technical leadership, Microsoft 365 depth and applied AI initiatives shaped through real enterprise delivery.'
+        'SharePoint depth, growing solution design responsibility and applied innovation shaped through real enterprise delivery.'
+    },
+    caseStudies: {
+      eyebrow: 'Solution Design',
+      challengeLabel: 'Challenge',
+      decisionsLabel: 'Decisions & criteria',
+      evidenceLabel: 'Public evidence'
+    },
+    innovation: {
+      eyebrow: 'Innovation & Applied AI',
+      scopeLabel: 'Scope & maturity'
     },
     projects: {
       eyebrow: 'Selected Solutions',
       roleLabel: 'Role',
-      impactLabel: 'What it shows',
+      impactLabel: 'Decisions & scope',
       repositoryLabel: 'Repository',
       livePreviewLabel: 'Live preview',
       noDemoLabel: 'No public demo yet'
+    },
+    certifications: {
+      eyebrow: 'Certifications & professional development'
+    },
+    insights: {
+      eyebrow: 'Technical Insights'
     },
     contact: {
       eyebrow: 'Contact',
@@ -55,23 +74,24 @@ const portfolioEn = {
   visualDirection: {
     label: 'Microsoft 365 + AI',
     statement:
-      'I lead and build solutions across Microsoft 365, SharePoint and Power Platform, using Copilot, agents and AI accelerators to improve productivity, adoption and delivery.'
+      'I design and build solutions across Microsoft 365, SharePoint and Power Platform, introducing automation and AI where they create practical value for productivity, adoption and delivery.'
   },
   navigation: [
-    { label: 'Mindset', href: '#about' },
+    { label: 'Profile', href: '#about' },
     { label: 'Capabilities', href: '#skills' },
     { label: 'Experience', href: '#experience' },
-    { label: 'Solutions', href: '#projects' },
-    { label: 'Value', href: '#value' },
+    { label: 'Cases + AI', href: '#case-studies' },
+    { label: 'Projects', href: '#projects' },
+    { label: 'Credentials', href: '#certifications' },
     { label: 'Contact', href: '#contact' }
   ],
   hero: {
-    name: 'Regy',
-    title: 'Microsoft 365, Power Platform and applied AI that transform how teams work.',
+    name: 'Regina Rodríguez',
+    title: 'Microsoft 365 Solutions Developer.',
     subtitle:
-      'Technical leadership, Modern Work, Copilot, AI agents and automation used to turn business needs into useful, secure and scalable solutions.',
+      'Solution Design and Applied AI for SharePoint Online, Power Platform and Azure services that create practical value.',
     description:
-      'Microsoft 365 and SharePoint Online professional with more than five years of experience designing, building and evolving enterprise solutions. Now focused on Team Leadership and the practical application of AI through Copilot Studio, Microsoft 365 Copilot, GitHub Copilot, agents, reusable assets and accelerators.',
+      'Microsoft 365 and SharePoint Online professional with enterprise solution delivery experience since 2022. I am expanding my focus towards solution design, technical reviews, client communication and the practical assessment of Copilot, agents and accelerators.',
     primaryCta: {
       label: 'Explore solutions',
       href: '#projects'
@@ -86,20 +106,20 @@ const portfolioEn = {
       'SharePoint Online',
       'Copilot Studio',
       'AI Agents',
-      'GitHub Copilot'
+      'Solution Design'
     ],
     metrics: [
       {
-        label: 'Technical leadership',
-        value: 'Team guidance, approach and code reviews, good practices and support for complex technical decisions.'
+        label: 'Microsoft 365 delivery',
+        value: 'SharePoint and Power Platform solutions built for enterprise scenarios, modernisation and real adoption.'
+      },
+      {
+        label: 'Solution design',
+        value: 'Needs analysis, feasibility, alternatives, documentation and technical decisions shaped for maintainable delivery.'
       },
       {
         label: 'Applied AI',
         value: 'Copilot Studio, Microsoft 365 Copilot and GitHub Copilot assessed through agents, demos and proofs of concept.'
-      },
-      {
-        label: 'Assets & accelerators',
-        value: 'Reusable components and foundations that speed up delivery and turn innovation into practical capabilities.'
       },
       {
         label: 'Client-facing delivery',
@@ -112,8 +132,8 @@ const portfolioEn = {
         copy: 'Exploring and building agents, copilots and assisted experiences that solve concrete productivity and knowledge needs.'
       },
       {
-        title: 'Leadership',
-        copy: 'Connecting clients, teams and technology to make sound decisions, unblock problems and raise delivery quality.'
+        title: 'Technical design',
+        copy: 'Connecting requirements, constraints and technology to assess alternatives and define solutions that can evolve clearly.'
       },
       {
         title: 'Acceleration',
@@ -122,35 +142,35 @@ const portfolioEn = {
     ]
   },
   about: {
-    title: 'Technical leadership and applied AI across the Microsoft ecosystem.',
+    title: 'From implementation to Microsoft 365 solution design.',
     description:
-      'My background combines strong delivery experience across SharePoint Online, SPFx, React, TypeScript, Microsoft Graph, Power Platform and Azure with a natural progression into technical leadership. I contribute from early analysis and validation through implementation, deployment, documentation and continuous improvement.',
+      'My background combines delivery across SharePoint Online, SPFx, React, TypeScript, Microsoft Graph, Power Platform and Azure with growing involvement in analysis, solution definition, technical reviews, POCs and client communication.',
     pullQuote:
-      'My focus is turning Microsoft and AI capabilities into solutions a team can deliver and a client can adopt.',
+      'My focus is turning Microsoft and AI capabilities into solutions that are technically sound, clear to clients and adoptable by users.',
     body:
-      'Alongside solution delivery, I work on innovation initiatives involving Copilot Studio, Microsoft 365 Copilot and GitHub Copilot. I create AI agents, reusable assets and accelerators, prepare demos and POCs, assess their fit for client work and share technical knowledge to support responsible, high-impact adoption.',
+      'I also contribute to innovation initiatives involving Copilot Studio, Microsoft 365 Copilot and GitHub Copilot, creating and assessing agents, reusable assets and accelerators through demos and proofs of concept. My professional direction is towards progressively greater responsibility in technical design, team support and solution coordination.',
     highlights: [
       {
         label: '01',
-        title: 'Team Leadership',
-        copy: 'I guide the team through technical approaches, code reviews, good practices and complex problem solving while keeping business needs and implementation aligned.'
+        title: 'Enterprise delivery',
+        copy: 'I work on Microsoft 365 solutions shaped by migrations, permissions, governance, integrations and real adoption needs.'
       },
       {
         label: '02',
-        title: 'AI innovation',
-        copy: 'I assess Copilot capabilities and build agents, demos and POCs to identify viable use cases for projects and client proposals.'
+        title: 'Solution Design',
+        copy: 'I am extending my involvement in feasibility analysis, option definition, documentation, technical reviews and client communication.'
       },
       {
         label: '03',
-        title: 'Reusable accelerators',
-        copy: 'I turn technical learnings into reusable assets, patterns and accelerators that reduce lead time, standardise delivery and support adoption.'
+        title: 'Growing applied AI practice',
+        copy: 'I explore Copilot, agents, reusable assets and accelerators through use cases, demos and POCs, clearly separating prototypes, internal practice and delivered work.'
       }
     ]
   },
   skills: {
-    title: 'Capabilities for leading Microsoft 365 solutions and advancing applied AI.',
+    title: 'Capabilities for building, designing and evolving Microsoft 365 solutions.',
     description:
-      'A blend of technical leadership, delivery experience and hands-on AI exploration that takes new capabilities from idea to an adoptable solution.',
+      'A blend of technical depth, delivery experience and hands-on AI exploration connecting implementation, design and adoption.',
     groups: [
       {
         label: 'Applied AI',
@@ -158,7 +178,7 @@ const portfolioEn = {
         mark: 'AI',
         featured: true,
         copy:
-          'Exploring and building AI capabilities around real use cases, from agents and POCs to reusable assets that accelerate new solutions.',
+          'Hands-on exploration of Copilot Studio, Microsoft 365 Copilot and GitHub Copilot through agents, demos, POCs and accelerators in development.',
         items: [
           'Copilot Studio',
           'Microsoft 365 Copilot',
@@ -171,19 +191,19 @@ const portfolioEn = {
         ]
       },
       {
-        label: 'Leadership',
-        title: 'Team Leadership & delivery',
-        mark: 'TL',
+        label: 'Design & delivery',
+        title: 'Solution Design & technical support',
+        mark: 'SD',
         copy:
-          'Technical guidance and client communication used to turn needs, constraints and opportunities into clear execution.',
+          'Growing involvement in solution definition and the communication needed to turn requirements and constraints into clear execution.',
         items: [
-          'Technical coordination',
-          'Client communication',
-          'Requirements discovery',
+          'Requirements analysis',
           'Feasibility analysis',
+          'Technical design',
           'Code reviews',
           'Good practices',
-          'Mentoring & guidance'
+          'Documentation',
+          'Client communication'
         ]
       },
       {
@@ -238,13 +258,13 @@ const portfolioEn = {
     ]
   },
   experience: {
-    title: 'From SharePoint specialisation to technical leadership and AI innovation.',
+    title: 'A path from SharePoint delivery towards Solution Design and applied AI.',
     description:
-      'A professional progression combining technical depth, business awareness, team guidance and adoption of new AI capabilities across the Microsoft ecosystem.',
+      'A professional progression combining technical depth, business awareness and growing involvement in solution design, client work and innovation.',
     signals: [
-      'Technical leadership and team guidance',
+      'Technical design and solution reviews',
       'Copilot Studio, Microsoft 365 Copilot and GitHub Copilot',
-      'AI agents, reusable assets and accelerators',
+      'AI agents, reusable assets and accelerators under assessment',
       'SharePoint, SPFx, Power Platform, Graph and Azure',
       'POCs, proposals and client communication',
       'Documentation, knowledge sharing and technology adoption'
@@ -252,36 +272,21 @@ const portfolioEn = {
     stages: [
       {
         step: '01',
-        label: 'Sogeti · Remote | Mar 2027 - Present',
-        title: 'Microsoft 365 & Power Platform Team Lead',
+        label: 'Sogeti · Remote | Mar 2025 - Present',
+        title: 'SharePoint & Power Apps Developer',
         copy:
-          'Technical leadership for Microsoft 365, SharePoint Online and Power Platform solutions, from needs analysis and proposal definition through implementation guidance. Client communication, options assessment, technical designs, diagrams, POCs and documentation, plus development coordination, approach and code reviews and support for complex decisions. Driving initiatives around Copilot Studio, Microsoft 365 Copilot and GitHub Copilot by creating agents, reusable assets, accelerators and technical content that turn emerging capabilities into practical opportunities.',
+          'I build enhancements and new SharePoint Online solutions following migrations from on-premise environments. I deliver SPFx web parts, extensions and Form Customizers with React, TypeScript, Fluent UI and Node.js, alongside integrations with Microsoft Graph, .NET, Azure Functions and Power Platform. I create Power Apps applications, Power Automate workflows and PowerShell and PnP scripts, and contribute to client POCs, documentation and presentations. My involvement is increasingly extending into solution definition, feasibility analysis, technical reviews and applied AI initiatives involving Copilot, agents, reusable assets and accelerators.',
         items: [
-          'Technical leadership & coordination',
-          'Microsoft 365, SharePoint & Power Platform',
-          'Copilot Studio & AI agents',
-          'Assets, accelerators, demos & POCs',
-          'Client communication & proposals',
-          'Good practices, reviews & mentoring'
+          'SharePoint Online, SPFx, React & TypeScript',
+          'Power Apps & Power Automate',
+          'Microsoft Graph, .NET & Azure Functions',
+          'PowerShell & PnP',
+          'POCs, documentation & client communication',
+          'Copilot, agents & accelerators under assessment'
         ]
       },
       {
         step: '02',
-        label: 'Sogeti · Remote | Mar 2025 - Mar 2027',
-        title: 'SharePoint & Power Apps Developer',
-        copy:
-          'Built enhancements and new SharePoint Online solutions following migrations from on-premise environments. Delivered SPFx web parts, extensions and Form Customizers with React, TypeScript, Fluent UI and Node.js; integrations with Microsoft Graph, .NET, Azure Functions and Power Platform; and custom applications and automation using Power Apps and Power Automate. Also created PowerShell and PnP scripts, client POCs, functional and technical documentation, user guides and presentations to support adoption.',
-        items: [
-          'SharePoint Online modernisation',
-          'SPFx, React, TypeScript & Fluent UI',
-          'Power Apps & Power Automate',
-          'Microsoft Graph, .NET & Azure Functions',
-          'PowerShell & PnP',
-          'POCs, documentation & adoption'
-        ]
-      },
-      {
-        step: '03',
         label: 'Hiberus · Remote | Oct 2022 - Mar 2025',
         title: 'SharePoint Developer',
         copy:
@@ -297,10 +302,114 @@ const portfolioEn = {
       }
     ]
   },
-  projects: {
-    title: 'Selected solutions and reusable foundations for Microsoft 365, automation and innovation.',
+  caseStudies: {
+    title: 'Solution Design & case studies.',
     description:
-      'A selection of public projects reflecting my technical foundation across SharePoint, collaboration and integration. That experience now informs the AI agents, reusable assets and accelerators I build for enterprise scenarios.',
+      'Scenarios and prototypes showing how I assess requirements, alternatives, security, governance and feasibility. Each status clearly separates implemented work from conceptual design.',
+    items: [
+      {
+        title: 'Enterprise SharePoint Provisioning',
+        category: 'Microsoft 365 · Governance · Automation',
+        status: 'Design scenario',
+        summary:
+          'A reference design for standardising provisioning and lifecycle management across SharePoint Online collaboration spaces.',
+        challenge:
+          'Balance creation speed, permission control, traceability and maintainability without relying on manual processes that are difficult to scale.',
+        decisions: [
+          'A request and approval flow before provisioning.',
+          'Entra ID groups and permissions defined by responsibility.',
+          'Power Platform and PnP automation for repeatable patterns.',
+          'Review, renewal and closure policies across the lifecycle.'
+        ],
+        evidence: 'An anonymised diagram and decision log are in preparation.'
+      },
+      {
+        title: 'Enterprise People Directory',
+        category: 'API Design · Scalability · Integration',
+        status: 'Design scenario',
+        summary:
+          'A design case for an enterprise directory with a requirement of approximately 500,000 users and filtered search.',
+        challenge:
+          'Avoid bulk client-side loading and retain a useful search experience when scale makes pagination, contracts and performance core decisions.',
+        decisions: [
+          'Server-side pagination, filtering and sorting.',
+          'Stable API contracts returning only the data required.',
+          'Indexes, limits and caching strategy driven by measurement.',
+          'Observability and load testing before setting thresholds.'
+        ],
+        evidence: 'A technical document and integration diagram are in preparation.'
+      },
+      {
+        title: 'AI-powered Enterprise Knowledge',
+        category: 'Copilot Studio · Applied AI · Security',
+        status: 'Exploratory prototype',
+        summary:
+          'Assessment of an enterprise knowledge assistant focused on scope, sources, constraints and feasibility.',
+        challenge:
+          'Provide useful answers while retaining control over permissions, source quality, traceability and agent boundaries.',
+        decisions: [
+          'Bounded knowledge sources with source permissions respected.',
+          'Explicit grounding, instructions and agent boundaries.',
+          'Test cases covering quality, security and ungrounded answers.',
+          'Feasibility gates before moving beyond a POC.'
+        ],
+        evidence: 'Prototype; anonymised public documentation is pending.'
+      }
+    ]
+  },
+  innovation: {
+    title: 'Innovation & Applied AI.',
+    description:
+      'Initiatives through which I explore, validate and translate new Microsoft capabilities into use cases, prototypes and reusable assets, with their maturity clearly identified.',
+    items: [
+      {
+        title: 'Copilot Studio Agents',
+        status: 'Prototype',
+        focus: 'Agents & use cases',
+        contribution: 'Agent design, scope definition and assessment of scenarios where a conversational experience can create value.',
+        scope: 'Demos and POCs; work still under validation is not presented as a delivered product.'
+      },
+      {
+        title: 'Access to Power Platform Modernisation',
+        status: 'Assessment',
+        focus: 'Modernisation',
+        contribution: 'Feasibility, data model, experience and automation assessment for moving legacy applications towards Power Platform capabilities.',
+        scope: 'Design assessment; decisions depend on volume, licensing, security and integration constraints.'
+      },
+      {
+        title: 'Microsoft 365 Knowledge Assistant',
+        status: 'Prototype',
+        focus: 'Enterprise knowledge',
+        contribution: 'Exploration of assistants grounded in Microsoft 365 sources with attention to permissions, quality and response boundaries.',
+        scope: 'Exploratory prototype with anonymised public documentation still pending.'
+      },
+      {
+        title: 'Assets & Accelerators',
+        status: 'In development',
+        focus: 'Reuse',
+        contribution: 'Reusable foundations, patterns and components intended to reduce repeated work and improve consistency across new solutions.',
+        scope: 'Internal, evolving work; no confidential details or unverified savings are published.'
+      },
+      {
+        title: 'GitHub Copilot in the SDLC',
+        status: 'Applied practice',
+        focus: 'Software lifecycle',
+        contribution: 'Assessment of AI across analysis, implementation, review, documentation and testing with human validation and quality controls.',
+        scope: 'A working and learning practice, not presented as a standalone product.'
+      },
+      {
+        title: 'Microsoft Capability Watch',
+        status: 'Ongoing',
+        focus: 'Research & communication',
+        contribution: 'Reviewing new capabilities, preparing demos and creating technical content that translates technology into understandable opportunities.',
+        scope: 'Includes contributions to La Voz de Sogeti; public links are pending confirmation.'
+      }
+    ]
+  },
+  projects: {
+    title: 'Selected technical projects.',
+    description:
+      'A selection of public projects showing my technical foundation across SharePoint, collaboration, integration and application design.',
     items: [
       {
         title: 'GameDirectory',
@@ -369,22 +478,6 @@ const portfolioEn = {
         accent: ['#5766ff', '#a7b4ff']
       },
       {
-        title: 'WebApi',
-        category: 'Integration foundation',
-        status: 'Sandbox for future services',
-        description:
-          'A lightweight API-oriented repository kept as a base for service-layer exploration, decoupled planning and future integrations, useful as a placeholder for backend thinking that can mature into a wider enterprise solution.',
-        stack: ['C#', 'Service planning', 'API exploration', 'Repository setup'],
-        role: 'Exploration of backend structure and integration-ready foundations.',
-        impact:
-          'Keeps a lightweight base for decoupled services and future enterprise integrations, without pretending to be more complete than it currently is.',
-        links: {
-          repo: 'https://github.com/ladyArray/WebApi',
-          demo: null
-        },
-        accent: ['#5d74ff', '#87d5ff']
-      },
-      {
         title: 'WikiUsers',
         category: 'Knowledge Lookup / Collaboration',
         status: 'Technical assessment turned product-like prototype',
@@ -402,42 +495,87 @@ const portfolioEn = {
       }
     ]
   },
-  values: {
-    title: 'What I bring is technical leadership with Microsoft depth and a focus on useful AI.',
+  certifications: {
+    title: 'Certifications & professional development.',
     description:
-      'I add the most value when a business need must connect with a team, a reliable platform and a genuine automation or AI opportunity.',
+      'Earned credentials, internal development and future goals are shown separately to distinguish verified progress, current preparation and roadmap.',
     items: [
       {
-        mark: '01',
-        title: 'SharePoint expertise without tunnel vision',
-        copy: 'I can add real value in Microsoft 365 environments, especially with SharePoint Online and SPFx, while thinking beyond a single web part or isolated screen.'
+        kind: 'earned',
+        code: 'AZ-900',
+        title: 'Microsoft Azure Fundamentals',
+        issuer: 'Microsoft',
+        status: 'Earned',
+        date: '2024'
       },
       {
-        mark: '02',
-        title: 'Leadership that moves teams forward',
-        copy: 'I support decisions, reviews and complex problem solving while promoting good practices and clear communication between clients and delivery teams.'
+        kind: 'earned',
+        code: 'PL-900',
+        title: 'Microsoft Power Platform Fundamentals',
+        issuer: 'Microsoft',
+        status: 'Earned',
+        date: '2024'
       },
       {
-        mark: '03',
-        title: 'AI applied, not only explored',
-        copy: 'I turn Copilot, agents and emerging capabilities into demos, POCs, reusable assets and accelerators that validate value and speed up adoption.'
+        kind: 'internal',
+        code: 'L0',
+        title: 'Aspiring Architect',
+        issuer: 'Capgemini · Internal certification',
+        status: 'Earned',
+        date: '2026'
       },
       {
-        mark: '04',
-        title: 'Clarity that supports adoption',
-        copy: 'I care about visual clarity and user experience because adoption matters, especially when enterprise solutions need to feel approachable without losing technical seriousness.'
+        kind: 'progress',
+        code: 'SC-300',
+        title: 'Microsoft Identity and Access Administrator',
+        issuer: 'Microsoft',
+        status: 'In preparation',
+        date: 'Active professional development'
+      },
+      {
+        kind: 'roadmap',
+        code: '2027 ROADMAP',
+        title: 'Microsoft 365 & AI',
+        issuer: 'Specialised learning',
+        status: 'Planned',
+        date: '2027 roadmap'
+      }
+    ]
+  },
+  insights: {
+    title: 'Technical knowledge shared and turned into better judgement.',
+    description:
+      'Knowledge sharing, documentation and continuous capability assessment are part of how I consolidate learning and support technology adoption.',
+    items: [
+      {
+        label: 'Knowledge sharing',
+        title: 'La Voz de Sogeti',
+        copy: 'Technical articles and content covering Microsoft ecosystem updates and their practical application.',
+        visibility: 'Internal content · public links to be confirmed'
+      },
+      {
+        label: 'Research',
+        title: 'Microsoft Capability Watch',
+        copy: 'Reviewing new capabilities, assessing use cases and preparing demos to separate signal, maturity and opportunity.',
+        visibility: 'Ongoing practice'
+      },
+      {
+        label: 'Adoption',
+        title: 'Documentation that travels with the solution',
+        copy: 'Technical designs, functional documentation, user guides and presentations shaped for teams, clients and end users.',
+        visibility: 'Professional delivery'
       }
     ]
   },
   contact: {
     title: 'Let’s connect around Microsoft 365, Power Platform and applied AI.',
     description:
-      'I work as a Microsoft 365 & Power Platform Team Lead at Sogeti, combining technical leadership, deep SharePoint experience and the creation of AI agents, reusable assets and accelerators. If you want to turn Microsoft capabilities into adoptable, high-impact solutions, I would be glad to connect.',
+      'I currently work as a SharePoint & Power Apps Developer at Sogeti. I combine Microsoft 365 and SharePoint delivery experience with growing involvement in solution design, Power Platform and applied AI initiatives. My next professional step is oriented towards progressively greater technical guidance and coordination responsibility.',
     availability: [
-      'Microsoft 365 Team Leadership',
+      'Microsoft 365 Solution Design',
+      'SharePoint, SPFx & Power Platform',
       'Copilot Studio & AI agents',
-      'Reusable assets & accelerators',
-      'SharePoint, SPFx & Power Platform'
+      'Progression towards technical leadership'
     ],
     links: [
       {
@@ -445,6 +583,12 @@ const portfolioEn = {
         label: 'Email',
         value: 'regina.rguez.c@gmail.com',
         href: 'mailto:regina.rguez.c@gmail.com'
+      },
+      {
+        type: 'resume',
+        label: 'Resume',
+        value: 'Request the latest version',
+        href: 'mailto:regina.rguez.c@gmail.com?subject=Resume%20-%20Regina%20Rodriguez'
       },
       {
         type: 'linkedin',

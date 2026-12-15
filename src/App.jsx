@@ -4,12 +4,23 @@ import HeroSection from './components/HeroSection';
 import AboutSection from './components/AboutSection';
 import SkillsSection from './components/SkillsSection';
 import ExperienceSection from './components/ExperienceSection';
+import CaseStudiesSection from './components/CaseStudiesSection';
+import InnovationSection from './components/InnovationSection';
 import ProjectsSection from './components/ProjectsSection';
-import ValueSection from './components/ValueSection';
+import CertificationsSection from './components/CertificationsSection';
+import InsightsSection from './components/InsightsSection';
 import ContactSection from './components/ContactSection';
 import { defaultLocale, portfolio, supportedLocales } from './data/portfolio';
 
 const LOCALE_STORAGE_KEY = 'regy-portfolio-locale';
+
+function updateMeta(selector, content) {
+  const tag = document.querySelector(selector);
+
+  if (tag) {
+    tag.setAttribute('content', content);
+  }
+}
 
 function getInitialLocale() {
   if (typeof window === 'undefined') {
@@ -40,15 +51,22 @@ export default function App() {
     document.documentElement.lang = locale;
     document.title = content.meta.title;
 
-    const descriptionTag = document.querySelector('meta[name="description"]');
-
-    if (descriptionTag) {
-      descriptionTag.setAttribute('content', content.meta.description);
-    }
+    updateMeta('meta[name="description"]', content.meta.description);
+    updateMeta('meta[property="og:title"]', content.meta.title);
+    updateMeta('meta[property="og:description"]', content.meta.description);
+    updateMeta('meta[property="og:locale"]', locale === 'es' ? 'es_ES' : 'en_US');
+    updateMeta('meta[name="twitter:title"]', content.meta.title);
+    updateMeta('meta[name="twitter:description"]', content.meta.description);
   }, [content.meta.description, content.meta.title, locale]);
 
   return (
     <div className="relative isolate overflow-hidden bg-base text-ink">
+      <a
+        href="#main-content"
+        className="sr-only fixed left-4 top-4 z-[100] rounded-full bg-white px-4 py-2 text-sm font-medium text-base focus:not-sr-only"
+      >
+        {content.ui.skipToContent}
+      </a>
       <div className="fixed inset-0 -z-20 bg-base" />
       <div className="fixed inset-0 -z-10 overflow-hidden">
         <div className="absolute left-[-12rem] top-[-8rem] h-[34rem] w-[34rem] rounded-full bg-violet/30 blur-[150px]" />
@@ -65,7 +83,7 @@ export default function App() {
         ui={content.ui.header}
       />
 
-      <main className="relative z-10">
+      <main id="main-content" className="relative z-10" tabIndex="-1">
         <HeroSection
           hero={content.hero}
           visualDirection={content.visualDirection}
@@ -74,8 +92,11 @@ export default function App() {
         <AboutSection about={content.about} eyebrow={content.ui.sections.about} />
         <SkillsSection skills={content.skills} eyebrow={content.ui.sections.skills} />
         <ExperienceSection experience={content.experience} ui={content.ui.experience} />
+        <CaseStudiesSection caseStudies={content.caseStudies} ui={content.ui.caseStudies} />
+        <InnovationSection innovation={content.innovation} ui={content.ui.innovation} />
         <ProjectsSection projects={content.projects} ui={content.ui.projects} />
-        <ValueSection values={content.values} eyebrow={content.ui.sections.value} />
+        <CertificationsSection certifications={content.certifications} ui={content.ui.certifications} />
+        <InsightsSection insights={content.insights} ui={content.ui.insights} />
         <ContactSection contact={content.contact} ui={content.ui.contact} />
       </main>
     </div>

@@ -1,5 +1,6 @@
-import { useEffect, useState } from 'react';
-import { motion, useScroll, useSpring } from 'framer-motion';
+import { useEffect, useRef, useState } from 'react';
+import { AnimatePresence, motion, useScroll, useSpring } from 'framer-motion';
+import { Menu, X } from 'lucide-react';
 
 function LanguageToggle({ locale, onLocaleChange, ui }) {
   return (
@@ -51,6 +52,9 @@ function LanguageToggle({ locale, onLocaleChange, ui }) {
 
 export default function Header({ items, locale, onLocaleChange, ui }) {
   const [activeSection, setActiveSection] = useState('');
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const menuButtonRef = useRef(null);
+  const firstMobileLinkRef = useRef(null);
   const { scrollYProgress } = useScroll();
   const progressScale = useSpring(scrollYProgress, {
     stiffness: 180,
@@ -90,6 +94,39 @@ export default function Header({ items, locale, onLocaleChange, ui }) {
     };
   }, [items]);
 
+  useEffect(() => {
+    setMobileMenuOpen(false);
+  }, [locale]);
+
+  useEffect(() => {
+    if (!mobileMenuOpen) {
+      return undefined;
+    }
+
+    firstMobileLinkRef.current?.focus();
+
+    const handleKeyDown = (event) => {
+      if (event.key === 'Escape') {
+        setMobileMenuOpen(false);
+        requestAnimationFrame(() => menuButtonRef.current?.focus());
+      }
+    };
+
+    const handleResize = () => {
+      if (window.innerWidth >= 1280) {
+        setMobileMenuOpen(false);
+      }
+    };
+
+    window.addEventListener('keydown', handleKeyDown);
+    window.addEventListener('resize', handleResize);
+
+    return () => {
+      window.removeEventListener('keydown', handleKeyDown);
+      window.removeEventListener('resize', handleResize);
+    };
+  }, [mobileMenuOpen]);
+
   return (
     <header className="pointer-events-none fixed inset-x-0 top-0 z-40">
       <div className="section-shell relative flex items-center justify-between py-5">
@@ -102,13 +139,14 @@ export default function Header({ items, locale, onLocaleChange, ui }) {
         >
           <span className="h-2.5 w-2.5 rounded-full bg-ice shadow-[0_0_18px_rgba(125,226,255,0.95)]" />
           <span className="font-display text-base tracking-[0.2em] text-white">REGY</span>
-          <span className="hidden text-xs uppercase tracking-[0.24em] text-mist/80 sm:block">
+          <span className="hidden text-xs uppercase tracking-[0.24em] text-mist/80 2xl:block">
             {ui.brandTagline}
           </span>
         </motion.a>
 
         <motion.nav
-          className="pointer-events-auto hidden items-center gap-1 rounded-full border border-white/10 bg-white/[0.05] p-1 shadow-soft backdrop-blur-xl lg:flex"
+          aria-label={ui.navigationLabel}
+          className="pointer-events-auto hidden items-center gap-1 rounded-full border border-white/10 bg-white/[0.05] p-1 shadow-soft backdrop-blur-xl xl:flex"
           initial={{ opacity: 0, y: -18 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
@@ -118,6 +156,7 @@ export default function Header({ items, locale, onLocaleChange, ui }) {
               key={item.href}
               href={item.href}
               data-active={activeSection === item.href}
+              aria-current={activeSection === item.href ? 'location' : undefined}
               className="nav-link"
             >
               {item.label}
@@ -127,6 +166,7 @@ export default function Header({ items, locale, onLocaleChange, ui }) {
 
         <div className="flex items-center gap-3">
           <motion.div
+            className="hidden sm:block"
             initial={{ opacity: 0, y: -18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
@@ -136,21 +176,69 @@ export default function Header({ items, locale, onLocaleChange, ui }) {
 
           <motion.a
             href="#contact"
-            className="pointer-events-auto button-secondary hidden sm:inline-flex"
+            className="pointer-events-auto button-secondary hidden 2xl:inline-flex"
             initial={{ opacity: 0, y: -18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.14, ease: [0.22, 1, 0.36, 1] }}
           >
             {ui.contactCta}
           </motion.a>
+
+          <motion.button
+            ref={menuButtonRef}
+            type="button"
+            aria-expanded={mobileMenuOpen}
+            aria-controls="mobile-navigation"
+            aria-label={mobileMenuOpen ? ui.closeMenuLabel : ui.openMenuLabel}
+            onClick={() => setMobileMenuOpen((isOpen) => !isOpen)}
+            className="pointer-events-auto inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-white/[0.06] text-white shadow-soft backdrop-blur-xl transition hover:border-cobalt/30 hover:bg-white/[0.1] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cobalt/60 xl:hidden"
+            initial={{ opacity: 0, y: -18 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, delay: 0.14, ease: [0.22, 1, 0.36, 1] }}
+          >
+            {mobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+          </motion.button>
         </div>
 
-        <div className="pointer-events-none absolute inset-x-4 bottom-0 hidden h-px overflow-hidden rounded-full bg-white/[0.08] lg:block">
+        <div className="pointer-events-none absolute inset-x-4 bottom-0 hidden h-px overflow-hidden rounded-full bg-white/[0.08] xl:block">
           <motion.div
             className="h-full origin-left bg-[linear-gradient(90deg,rgba(136,102,255,0.2),rgba(125,226,255,0.95),rgba(55,168,255,0.2))] shadow-[0_0_18px_rgba(125,226,255,0.35)]"
             style={{ scaleX: progressScale }}
           />
         </div>
+
+        <AnimatePresence>
+          {mobileMenuOpen ? (
+            <motion.div
+              id="mobile-navigation"
+              className="pointer-events-auto absolute inset-x-4 top-[calc(100%-0.25rem)] overflow-hidden rounded-[1.7rem] border border-white/12 bg-[#080d1d]/95 p-3 shadow-[0_24px_70px_rgba(2,7,18,0.72)] backdrop-blur-2xl xl:hidden"
+              initial={{ opacity: 0, y: -10, scale: 0.98 }}
+              animate={{ opacity: 1, y: 0, scale: 1 }}
+              exit={{ opacity: 0, y: -8, scale: 0.98 }}
+              transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
+            >
+              <nav aria-label={ui.navigationLabel} className="grid gap-1 sm:grid-cols-2">
+                {items.map((item, index) => (
+                  <a
+                    key={item.href}
+                    ref={index === 0 ? firstMobileLinkRef : undefined}
+                    href={item.href}
+                    data-active={activeSection === item.href}
+                    aria-current={activeSection === item.href ? 'location' : undefined}
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="nav-link px-4 py-3"
+                  >
+                    {item.label}
+                  </a>
+                ))}
+              </nav>
+
+              <div className="mt-3 border-t border-white/10 pt-3 sm:hidden">
+                <LanguageToggle locale={locale} onLocaleChange={onLocaleChange} ui={ui.language} />
+              </div>
+            </motion.div>
+          ) : null}
+        </AnimatePresence>
       </div>
     </header>
   );

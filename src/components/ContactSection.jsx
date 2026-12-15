@@ -1,11 +1,12 @@
-import { ArrowUpRight, GitBranch, Link2, Mail } from 'lucide-react';
+import { ArrowUpRight, FileText, GitBranch, Link2, Mail } from 'lucide-react';
 import Reveal from './Reveal';
 import InteractiveSurface from './InteractiveSurface';
 
 const iconMap = {
   github: GitBranch,
   linkedin: Link2,
-  email: Mail
+  email: Mail,
+  resume: FileText
 };
 
 export default function ContactSection({ contact, ui }) {
