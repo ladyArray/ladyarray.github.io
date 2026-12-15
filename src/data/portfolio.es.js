@@ -5,9 +5,9 @@ const languageOptions = [
 
 export const portfolioEs = {
   meta: {
-    title: 'Regy | Desarrolladora de Soluciones Microsoft 365',
+    title: 'Regy | Microsoft 365 & Power Platform Team Lead',
     description:
-      'Perfil técnico centrado en SharePoint, SPFx, arquitectura de soluciones, automatización, integraciones y entrega real en entorno enterprise.'
+      'Team Lead especializada en Microsoft 365, Power Platform, SharePoint e IA aplicada mediante Copilot, agentes, assets y aceleradores.'
   },
   ui: {
     header: {
@@ -19,12 +19,12 @@ export const portfolioEs = {
       }
     },
     hero: {
-      visualDirectionEyebrow: 'Enfoque de solución',
+      visualDirectionEyebrow: 'IA aplicada y Modern Work',
       sceneLabel: 'Lattice resonante',
       sceneHint: 'Recorre el grafo y pulsa para fijar rutas de resonancia y abrir el núcleo.'
     },
     sections: {
-      about: 'Enfoque de solución',
+      about: 'Perfil profesional',
       skills: 'Capacidades',
       value: 'Por qué este perfil'
     },
@@ -32,7 +32,7 @@ export const portfolioEs = {
       eyebrow: 'Experiencia',
       introEyebrow: 'Lo que esto aporta',
       introStatement:
-        'Profundidad en SharePoint, visión de solución sobre Microsoft 365 y hábitos de entrega construidos en programas enterprise reales.'
+        'Liderazgo técnico, profundidad en Microsoft 365 e impulso de iniciativas de IA construidos sobre experiencia real en proyectos enterprise.'
     },
     projects: {
       eyebrow: 'Soluciones seleccionadas',
@@ -48,9 +48,9 @@ export const portfolioEs = {
     }
   },
   visualDirection: {
-    label: 'Sistemas Microsoft 365',
+    label: 'Microsoft 365 + IA',
     statement:
-      'Diseño e implemento soluciones sobre SharePoint, SPFx, Power Platform, flujos conectados con Azure y experiencias de colaboración, con una mentalidad de arquitectura formada en delivery enterprise real.'
+      'Lidero y desarrollo soluciones sobre Microsoft 365, SharePoint y Power Platform, incorporando Copilot, agentes y aceleradores de IA para mejorar la productividad, la adopción y la entrega.'
   },
   navigation: [
     { label: 'Enfoque', href: '#about' },
@@ -62,11 +62,11 @@ export const portfolioEs = {
   ],
   hero: {
     name: 'Regy',
-    title: 'Soluciones SharePoint y Microsoft 365 con mentalidad de arquitectura y entrega real.',
+    title: 'Microsoft 365, Power Platform e IA aplicada para transformar cómo trabajan los equipos.',
     subtitle:
-      'SPFx, Modern Work, Power Platform, automatización conectada con Azure y patrones de integración al servicio de sistemas útiles, mantenibles y creíbles en entornos enterprise.',
+      'Liderazgo técnico, Modern Work, Copilot, agentes IA y automatización para convertir necesidades de negocio en soluciones útiles, seguras y escalables.',
     description:
-      'Mi trabajo vive sobre todo en SharePoint Online y Microsoft 365, pero el valor que quiero aportar es más amplio: estructurar arquitectura de solución, definir flujos de colaboración, conectar servicios, apoyar adopción y explorar la IA como una capa práctica cuando realmente mejora claridad, automatización o soporte a la decisión.',
+      'Profesional especializada en Microsoft 365 y SharePoint Online con más de cinco años de experiencia en diseño, desarrollo y evolución de soluciones empresariales. Actualmente orientada al Team Leadership y a la aplicación práctica de IA mediante Copilot Studio, Microsoft 365 Copilot, GitHub Copilot, agentes, assets y aceleradores reutilizables.',
     primaryCta: {
       label: 'Explorar soluciones',
       href: '#projects'
@@ -76,84 +76,117 @@ export const portfolioEs = {
       href: '#contact'
     },
     highlights: [
-      'SharePoint Online',
-      'SPFx',
       'Microsoft 365',
       'Power Platform',
-      'Integración con Azure',
-      'IA aplicada'
+      'SharePoint Online',
+      'Copilot Studio',
+      'Agentes IA',
+      'GitHub Copilot'
     ],
     metrics: [
       {
-        label: 'Arquitectura de solución',
-        value: 'Estructura de plataforma, modelos de información y decisiones de implementación pensadas para crecer y mantenerse.'
+        label: 'Liderazgo técnico',
+        value: 'Acompañamiento al equipo, revisión de enfoques y código, buenas prácticas y apoyo en decisiones técnicas complejas.'
       },
       {
-        label: 'Entrega Modern Work',
-        value: 'SharePoint, superficies de colaboración y soluciones Microsoft 365 construidas para usuarios reales, migraciones y gobernanza.'
+        label: 'IA aplicada',
+        value: 'Copilot Studio, Microsoft 365 Copilot y GitHub Copilot evaluados mediante agentes, demos y pruebas de concepto.'
       },
       {
-        label: 'Automatización e integración',
-        value: 'Power Platform, Microsoft Graph, Azure Functions y scripting usados para conectar flujos y no dejarlos aislados.'
+        label: 'Assets y aceleradores',
+        value: 'Creación de componentes y bases reutilizables para acelerar la entrega y convertir la innovación en capacidades aplicables.'
       },
       {
-        label: 'Ejecución orientada a negocio',
-        value: 'Documentación técnica, POCs, presentaciones a cliente y una forma de pensar soluciones anclada en utilidad y adopción.'
+        label: 'Visión cliente y delivery',
+        value: 'Toma de requisitos, viabilidad, propuestas, POCs, documentación y acompañamiento de la implementación de principio a fin.'
       }
     ],
     orbit: [
       {
-        title: 'Arquitectura',
-        copy: 'Estructurar listas, servicios, APIs y flujos de colaboración en soluciones que puedan evolucionar sin perder coherencia.'
+        title: 'IA y agentes',
+        copy: 'Explorar y construir agentes, copilots y experiencias asistidas que resuelvan necesidades concretas de productividad y conocimiento.'
       },
       {
-        title: 'Modernización',
-        copy: 'Trabajar en contextos de migración, gobernanza y operación donde el reto no es solo construir, sino modernizar con criterio.'
+        title: 'Liderazgo',
+        copy: 'Conectar cliente, equipo y tecnología para tomar buenas decisiones, desbloquear problemas y elevar la calidad de la entrega.'
       },
       {
-        title: 'Automatización e IA',
-        copy: 'Tratar automatización, integración e IA como capas de palanca para mejorar flujos, búsqueda, guía o soporte a decisión cuando de verdad aportan.'
+        title: 'Aceleración',
+        copy: 'Crear assets, patrones y aceleradores reutilizables que reduzcan tiempos y faciliten la adopción de nuevas capacidades Microsoft.'
       }
     ]
   },
   about: {
-    title: 'Entrega Microsoft enterprise con mentalidad de arquitectura de solución.',
+    title: 'Liderazgo técnico e IA aplicada sobre el ecosistema Microsoft.',
     description:
-      'Desde 2022 construyo soluciones sobre SharePoint Online en contextos reales de delivery, primero en Hiberus y ahora en Sogeti, trabajando entre SPFx, React, TypeScript, PnPjs, Power Platform y automatización conectada con Azure. Lo que más me interesa no es una sola tecnología, sino cómo una plataforma de colaboración, su estructura y las necesidades del usuario se convierten en algo útil.',
+      'Mi trayectoria combina una base sólida de desarrollo en SharePoint Online, SPFx, React, TypeScript, Microsoft Graph, Power Platform y Azure con una evolución natural hacia el liderazgo técnico. Participo desde el análisis y la validación de una idea hasta su implementación, despliegue, documentación y mejora continua.',
     pullQuote:
-      'Aporto más cuando una solución necesita conectar plataforma, realidad de negocio y disciplina de implementación sin perder claridad.',
+      'Mi foco es convertir capacidades de Microsoft e IA en soluciones que el equipo pueda entregar y el cliente pueda adoptar.',
     body:
-      'Eso implica pensar más allá de una pantalla: arquitectura de información, capas de servicio mantenibles, restricciones de gobernanza, integraciones, adopción, documentación y contexto operativo. Sigo cuidando la calidad visual, pero al servicio de una experiencia de plataforma mejor resuelta, no como historia principal del portfolio.',
+      'Además del delivery de soluciones, trabajo en iniciativas de innovación con Copilot Studio, Microsoft 365 Copilot y GitHub Copilot. Creo agentes IA, assets y aceleradores, preparo demos y POCs, evalúo su encaje en proyectos y propuestas y comparto conocimiento técnico para impulsar una adopción responsable y con impacto real.',
     highlights: [
       {
         label: '01',
-        title: 'Modernización enterprise',
-        copy: 'Trabajo en proyectos de SharePoint Online que muchas veces llegan con historia on-premise detrás, así que estoy acostumbrada a modernizar sin perder de vista gobernanza, adopción y realidad de negocio.'
+        title: 'Team Leadership',
+        copy: 'Acompaño al equipo en enfoques, revisiones de código, buenas prácticas y resolución de problemas complejos, manteniendo alineadas la necesidad de negocio y la ejecución técnica.'
       },
       {
         label: '02',
-        title: 'Orquestación de plataforma',
-        copy: 'Mi día a día incluye web parts, extensiones y Form Customizers en SPFx, además de Power Platform, Azure Automation, Azure Functions, Microsoft Graph y flujos con PowerShell / PnP.'
+        title: 'Innovación con IA',
+        copy: 'Evalúo capacidades de Copilot y construyo agentes, demos y POCs para identificar casos de uso viables dentro de proyectos y propuestas para cliente.'
       },
       {
         label: '03',
-        title: 'Innovación aplicada',
-        copy: 'Me interesa especialmente la IA como capa de valor dentro de soluciones Microsoft: asistencia en búsqueda, experiencias guiadas, aceleración de flujos y patrones de acceso al conocimiento que resulten realmente útiles.'
+        title: 'Aceleradores reutilizables',
+        copy: 'Transformo aprendizajes técnicos en assets, patrones y aceleradores que ayudan a reducir tiempos, estandarizar la entrega y facilitar la adopción.'
       }
     ]
   },
   skills: {
-    title: 'Capacidades construidas entre entrega SharePoint, sistemas Modern Work e implementación con foco arquitectónico.',
+    title: 'Capacidades para liderar soluciones Microsoft 365 e impulsar IA aplicada.',
     description:
-      'El valor no está solo en conocer tecnologías, sino en combinarlas para construir soluciones de plataforma mantenibles, creíbles en contexto enterprise y comprensibles para las personas que dependen de ellas.',
+      'Una combinación de liderazgo técnico, experiencia de delivery y exploración práctica de IA para llevar nuevas capacidades desde la idea hasta una solución adoptable.',
     groups: [
       {
-        label: 'Core platform',
-        title: 'SharePoint y SPFx',
-        mark: 'SP',
+        label: 'IA aplicada',
+        title: 'Copilot, agentes y aceleradores',
+        mark: 'AI',
         featured: true,
         copy:
-          'La base más fuerte de mi perfil: construir soluciones sobre SharePoint Online con SPFx, React y TypeScript mientras se define arquitectura de información, flujos orientados a negocio y una estructura mantenible.',
+          'Exploración y construcción de capacidades de IA orientadas a casos de uso reales, desde agentes y POCs hasta assets que aceleran nuevas soluciones.',
+        items: [
+          'Copilot Studio',
+          'Microsoft 365 Copilot',
+          'GitHub Copilot',
+          'Agentes IA',
+          'Assets reutilizables',
+          'Aceleradores',
+          'Demos y POCs',
+          'Evaluación de casos de uso'
+        ]
+      },
+      {
+        label: 'Liderazgo',
+        title: 'Team Leadership y delivery',
+        mark: 'TL',
+        copy:
+          'Acompañamiento técnico de equipos y comunicación con cliente para convertir necesidades, restricciones y oportunidades en una ejecución clara.',
+        items: [
+          'Coordinación técnica',
+          'Interlocución con cliente',
+          'Toma de requisitos',
+          'Análisis de viabilidad',
+          'Revisión de código',
+          'Buenas prácticas',
+          'Mentoring y acompañamiento'
+        ]
+      },
+      {
+        label: 'Core platform',
+        title: 'SharePoint y Microsoft 365',
+        mark: 'SP',
+        copy:
+          'La base técnica del perfil: soluciones modernas de colaboración construidas para contextos enterprise, con foco en mantenibilidad, seguridad y adopción.',
         items: [
           'SharePoint Online',
           'SPFx',
@@ -162,137 +195,107 @@ export const portfolioEs = {
           'Fluent UI',
           'PnPjs',
           'Web parts y extensiones',
-          'Modelado de información'
+          'Form Customizers'
         ]
       },
       {
-        label: 'Modern Work',
-        title: 'Soluciones Microsoft 365',
-        mark: 'MW',
+        label: 'Automatización',
+        title: 'Power Platform',
+        mark: 'PP',
         copy:
-          'Una visión de solución que va más allá de una sola herramienta: superficies de colaboración, flujos de productividad, entrega con conciencia de gobernanza y comprensión de cómo trabajan los usuarios dentro de Microsoft 365.',
+          'Aplicaciones y automatizaciones integradas con Microsoft 365 para simplificar procesos y conectar información, usuarios y decisiones.',
         items: [
-          'Microsoft 365',
-          'Entrega con sensibilidad Teams',
+          'Power Apps',
+          'Power Automate',
+          'Copilot Studio',
+          'Conectores',
           'Listas y bibliotecas',
-          'Flujos de colaboración',
-          'Implementación con gobernanza en mente',
-          'UX orientada a adopción'
+          'Automatización de procesos',
+          'Gobierno y adopción'
         ]
       },
       {
         label: 'Integración',
-        title: 'Automatización, Azure y APIs',
+        title: 'Azure, Graph y ALM',
         mark: 'AZ',
         copy:
-          'Muy útil cuando una solución tiene que conectar más allá de la interfaz y formar parte de un ecosistema operativo más amplio.',
+          'Capacidades para integrar, desplegar y operar soluciones Microsoft 365 dentro de un ecosistema técnico más amplio.',
         items: [
-          'Power Automate',
-          'Power Apps',
           'Microsoft Graph',
           'Azure Functions',
-          'Azure Automation',
-          'PowerShell',
-          'Integraciones API'
-        ]
-      },
-      {
-        label: 'Arquitectura',
-        title: 'Diseño de solución y delivery',
-        mark: 'AR',
-        copy:
-          'La capa que une tecnología y ejecución: encuadre de solución, documentación, modelado, mantenibilidad y comunicación entre perfiles técnicos y de negocio.',
-        items: [
-          'Arquitectura de solución',
-          'Modelado de datos',
-          'Documentación técnica',
-          'Documentación funcional',
-          'POCs',
-          'Presentaciones a cliente',
-          'Entrega ágil'
-        ]
-      },
-      {
-        label: 'Innovación',
-        title: 'IA aplicada y claridad',
-        mark: 'AI',
-        copy:
-          'Me interesan la IA y la claridad visual desde una perspectiva de solución: guía útil, acceso al conocimiento, herramientas legibles y experiencias que ayuden a la adopción en lugar de distraer del producto.',
-        items: [
-          'Exploración de IA en workflows',
-          'Patrones de descubrimiento de conocimiento',
-          'Interfaces amigables para adopción',
-          'Dashboards interactivos',
-          'UX enterprise legible',
-          'Narrativa de solución'
+          '.NET',
+          'PowerShell y PnP',
+          'Azure DevOps',
+          'Despliegues y aprovisionamiento',
+          'Documentación técnica y funcional'
         ]
       }
     ]
   },
   experience: {
-    title: 'Una trayectoria construida en delivery enterprise, evolución de plataforma y ownership de solución.',
+    title: 'De la especialización en SharePoint al liderazgo técnico y la innovación con IA.',
     description:
-      'Mi recorrido ha crecido alrededor de modernización SharePoint, entrega sobre Microsoft 365, integraciones y el trabajo práctico necesario para que las plataformas de colaboración sean útiles en organizaciones reales.',
+      'Una evolución profesional que combina profundidad técnica, visión de negocio, acompañamiento de equipos y adopción de nuevas capacidades de IA en el ecosistema Microsoft.',
     signals: [
-      'Modernización SharePoint tras historias on-premise',
-      'Web parts, extensiones y Form Customizers en SPFx',
-      'Power Platform, Microsoft Graph y Azure Functions',
-      'Automatización con PowerShell y PnP',
-      'Documentación, POCs y delivery orientado a cliente',
-      'IA como capa futura de valor en soluciones Microsoft'
+      'Liderazgo y acompañamiento técnico de equipos',
+      'Copilot Studio, Microsoft 365 Copilot y GitHub Copilot',
+      'Creación de agentes IA, assets y aceleradores',
+      'SharePoint, SPFx, Power Platform, Graph y Azure',
+      'POCs, propuestas e interlocución con cliente',
+      'Documentación, divulgación y adopción tecnológica'
     ],
     stages: [
       {
         step: '01',
-        label: 'Sogeti | 2025 - Actualidad',
-        title: 'Power Platform, SharePoint & M365 Solutions Developer',
+        label: 'Sogeti · Remoto | Mar 2027 - Actualidad',
+        title: 'Microsoft 365 & Power Platform Team Lead',
         copy:
-          'Desarrollo soluciones modernas en SharePoint Online después de migraciones desde on-premise, con web parts, extensiones y Form Customizers en SPFx usando React y TypeScript, además de integraciones con Power Platform, Azure Automation y Azure Functions. El rol también incluye scripting con PowerShell y PnP, documentación técnica y funcional, POCs, presentaciones a cliente y encuadre de solución dentro de escenarios Microsoft 365 reales.',
+          'Liderazgo técnico de soluciones sobre Microsoft 365, SharePoint Online y Power Platform, desde el análisis de necesidades y la definición de la propuesta hasta el acompañamiento de su implementación. Interlocución con cliente, evaluación de alternativas, elaboración de diseños, diagramas, POCs y documentación, además de coordinación de desarrollos, revisión de enfoques y código y apoyo al equipo en decisiones complejas. Impulso iniciativas con Copilot Studio, Microsoft 365 Copilot y GitHub Copilot, creando agentes, assets, aceleradores y contenidos técnicos para convertir nuevas capacidades en oportunidades aplicables.',
         items: [
-          'Modernización SharePoint Online',
-          'SPFx web parts / extensiones / Form Customizers',
-          'Power Platform',
-          'Azure Automation & Functions',
-          'Documentación técnica + funcional',
-          'POCs y presentaciones a cliente'
+          'Liderazgo y coordinación técnica',
+          'Microsoft 365, SharePoint y Power Platform',
+          'Copilot Studio y agentes IA',
+          'Assets, aceleradores, demos y POCs',
+          'Interlocución y propuestas para cliente',
+          'Buenas prácticas, revisión y mentoring'
         ]
       },
       {
         step: '02',
-        label: 'Hiberus | 2022 - 2025',
-        title: 'SharePoint Developer',
+        label: 'Sogeti · Remoto | Mar 2025 - Mar 2027',
+        title: 'SharePoint y Power Apps Developer',
         copy:
-          'Trabajé en desarrollo SharePoint Online y soporte en entornos on-premise, construyendo soluciones SPFx con React, TypeScript y PnPjs, integrando APIs .NET y trabajando dentro de delivery ágil con Azure DevOps. Esta etapa reforzó tanto la disciplina de implementación como la capacidad de modernizar plataformas enterprise existentes sin tratarlas como si fueran demos greenfield.',
+          'Desarrollo de evolutivos y nuevas soluciones en SharePoint Online tras migraciones desde entornos on-premise. Implementación de web parts, extensiones y Form Customizers con SPFx, React, TypeScript, Fluent UI y Node.js; integraciones con Microsoft Graph, .NET, Azure Functions y Power Platform; y creación de aplicaciones y automatizaciones con Power Apps y Power Automate. También incluye scripting con PowerShell y PnP, POCs para cliente, documentación funcional y técnica, manuales y presentaciones para facilitar la adopción.',
         items: [
-          'SharePoint Online + soporte on-premise',
-          'SPFx + React + TypeScript',
-          'PnPjs e integraciones con APIs .NET',
-          'SCSS / CSS Modules',
-          'Azure DevOps',
-          'PowerShell / PnP'
+          'Modernización SharePoint Online',
+          'SPFx, React, TypeScript y Fluent UI',
+          'Power Apps y Power Automate',
+          'Microsoft Graph, .NET y Azure Functions',
+          'PowerShell y PnP',
+          'POCs, documentación y adopción'
         ]
       },
       {
         step: '03',
-        label: 'Base front-end | 2022',
-        title: 'Una base front-end que hoy refuerza la claridad de solución',
+        label: 'Hiberus · Remoto | Oct 2022 - Mar 2025',
+        title: 'SharePoint Developer',
         copy:
-          'A través del programa front-end de Hiberus University y proyectos en React, Angular y Vue, trabajé interfaces mobile-first y flujos con mentalidad de producto. Hoy esa base me ayuda a presentar soluciones Microsoft complejas con más claridad, pero ya no es el eje principal del perfil.',
+          'Desarrollo y migración de SharePoint on-premise a SharePoint Online mediante plantillas PnP, con implementación de web parts y extensiones usando SPFx, React, PnPjs, TypeScript, SASS, Fluent UI y Material UI. Integración con APIs .NET, administración de permisos y perfiles, automatización con Power Automate y gestión de entornos con PowerShell. Trabajo con Azure DevOps, revisiones de código, ESLint y Prettier, además de documentación, soporte, resolución de incidencias y pruebas previas a producción.',
         items: [
-          'Vue, Angular y React',
-          'Implementación responsive',
-          'Layouts accesibles',
-          'Pensamiento de producto',
-          'Claridad visual en herramientas complejas',
-          'Trabajo ágil'
+          'Migración de on-premise a SharePoint Online',
+          'SPFx, React, PnPjs y TypeScript',
+          'Plantillas PnP y PowerShell',
+          'APIs .NET y Power Automate',
+          'Azure DevOps y revisión de código',
+          'Pruebas, soporte y documentación'
         ]
       }
     ]
   },
   projects: {
-    title: 'Soluciones seleccionadas entre SharePoint, Modern Work, Azure y delivery con foco arquitectónico.',
+    title: 'Soluciones y bases reutilizables para Microsoft 365, automatización e innovación.',
     description:
-      'Esta selección prioriza el trabajo que mejor representa cómo pienso: soluciones SharePoint y Microsoft 365, diseño de aplicaciones con estructura, entrega preparada para Azure, patrones de integración y bases mantenibles para contexto enterprise.',
+      'Una selección de proyectos públicos que refleja mi base técnica en SharePoint, colaboración e integración. Esta experiencia alimenta hoy la creación de assets, aceleradores y agentes IA para escenarios enterprise.',
     items: [
       {
         title: 'GameDirectory',
@@ -302,7 +305,7 @@ export const portfolioEs = {
         description:
           'Un directorio estructurado sobre SharePoint Online construido como solución SPFx real, con vistas de catálogo, filtros, paneles de detalle, flujos CRUD, gestión de archivos, bloques de texto temático y enlaces útiles organizados sobre una capa de servicios reutilizable.',
         stack: ['SharePoint Online', 'SPFx 1.20', 'React', 'Fluent UI', 'PnP'],
-        role: 'Diseño de solución, modelo de información, arquitectura SPFx e interacción tipo producto dentro de Microsoft 365.',
+        role: 'Diseño de solución, modelo de información, estructura SPFx e interacción tipo producto dentro de Microsoft 365.',
         impact:
           'Demuestra cómo contenido basado en listas de SharePoint puede convertirse en una superficie de conocimiento mantenible, con servicios reutilizables, flujos de edición y una experiencia más cercana a aplicación.',
         links: {
@@ -334,9 +337,9 @@ export const portfolioEs = {
         description:
           'Un dashboard de seguimiento de releases preparado para Azure Static Web Apps, con datos tipados, vistas enroutadas, hooks personalizados, favoritos persistidos y un camino claro hacia Azure Functions si la solución crece más allá de datos estáticos.',
         stack: ['React', 'TypeScript', 'Vite', 'React Router', 'Azure Static Web Apps'],
-        role: 'Arquitectura front-end, estructura del dashboard y setup de despliegue orientado a Azure.',
+        role: 'Diseño front-end, estructura del dashboard y setup de despliegue orientado a Azure.',
         impact:
-          'Demuestra arquitectura front-end preparada para Azure, flujos de datos tipados y una ruta razonable para evolucionar desde una SPA limpia hacia una solución cloud más amplia.',
+          'Demuestra una base front-end preparada para Azure, flujos de datos tipados y una ruta razonable para evolucionar desde una SPA limpia hacia una solución cloud más amplia.',
         links: {
           repo: 'https://github.com/ladyArray/staticWebAppAzure',
           demo: null
@@ -345,15 +348,15 @@ export const portfolioEs = {
       },
       {
         title: 'ServiceDesk API',
-        category: 'Arquitectura / API',
+        category: 'Servicios / API',
         status: 'Plataforma de servicios por capas',
         featured: true,
         description:
           'Una API de soporte en ASP.NET Core organizada en Domain, Application, Infrastructure y Api, con EF Core, SQLite, Swagger, tests, Docker y una ruta de crecimiento documentada hacia SQL Server y despliegue enterprise.',
         stack: ['ASP.NET Core', '.NET 9', 'C#', 'EF Core', 'Swagger', 'Docker'],
-        role: 'Diseño de arquitectura, modelado de dominio, contratos API, documentación y base de testing.',
+        role: 'Diseño técnico, modelado de dominio, contratos API, documentación y base de testing.',
         impact:
-          'Muestra arquitectura de solución realista, separación clara de responsabilidades y un camino limpio hacia Azure App Service, Azure SQL e integración futura con Entra ID.',
+          'Muestra una separación clara de responsabilidades y un camino limpio hacia Azure App Service, Azure SQL e integración futura con Entra ID.',
         links: {
           repo: 'https://github.com/ladyArray/WebApp',
           demo: null
@@ -395,9 +398,9 @@ export const portfolioEs = {
     ]
   },
   values: {
-    title: 'Lo que aporto es profundidad de plataforma Microsoft con mentalidad de solución.',
+    title: 'Lo que aporto es liderazgo técnico con profundidad Microsoft y foco en IA útil.',
     description:
-      'Funciono mejor cuando un proyecto necesita estructura y claridad a la vez: una solución que funcione en condiciones reales, pueda evolucionar bien y siga resultando comprensible para las personas que la usan.',
+      'Aporto más cuando hay que conectar una necesidad de negocio con un equipo, una plataforma sólida y una oportunidad real de automatización o IA.',
     items: [
       {
         mark: '01',
@@ -406,13 +409,13 @@ export const portfolioEs = {
       },
       {
         mark: '02',
-        title: 'Mentalidad de arquitectura y mantenibilidad',
-        copy: 'Tiende a salirme natural pensar en estructura, límites de servicio, modelos de información, escalabilidad y evolución limpia en lugar de implementación puntual.'
+        title: 'Liderazgo que hace avanzar al equipo',
+        copy: 'Acompaño decisiones, revisiones y problemas complejos, cuidando buenas prácticas y haciendo que la comunicación entre cliente y desarrollo sea clara.'
       },
       {
         mark: '03',
-        title: 'Automatización, integración e IA pragmática',
-        copy: 'Power Platform, Azure Functions, Microsoft Graph, PowerShell y la exploración de IA tienen sentido para mí como parte de una estrategia de plataforma, no como extras desconectados.'
+        title: 'IA aplicada, no solo explorada',
+        copy: 'Convierto Copilot, agentes y nuevas capacidades en demos, POCs, assets y aceleradores que permiten validar valor y acelerar su adopción.'
       },
       {
         mark: '04',
@@ -422,14 +425,14 @@ export const portfolioEs = {
     ]
   },
   contact: {
-    title: 'Abierta a trabajo en Microsoft 365, SharePoint y soluciones con mentalidad arquitectónica.',
+    title: 'Conectemos para hablar de Microsoft 365, Power Platform e IA aplicada.',
     description:
-      'Actualmente trabajo como Power Platform & SharePoint Developer en Sogeti. Si buscas a alguien que combine fiabilidad enterprise, profundidad en SharePoint, pensamiento de arquitectura de solución y una capa de presentación moderna, estaré encantada de hablar contigo.',
+      'Trabajo como Microsoft 365 & Power Platform Team Lead en Sogeti, combinando liderazgo técnico, experiencia profunda en SharePoint y creación de agentes, assets y aceleradores de IA. Si buscas convertir capacidades Microsoft en soluciones adoptables y con impacto, estaré encantada de hablar contigo.',
     availability: [
-      'Soluciones Microsoft 365',
-      'SharePoint / SPFx',
-      'Power Platform y automatización',
-      'Entrega con mentalidad arquitectónica'
+      'Team Leadership en Microsoft 365',
+      'Copilot Studio y agentes IA',
+      'Assets y aceleradores',
+      'SharePoint, SPFx y Power Platform'
     ],
     links: [
       {
