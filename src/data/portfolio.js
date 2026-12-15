@@ -450,7 +450,7 @@ const portfolioEn = {
         type: 'linkedin',
         label: 'LinkedIn',
         value: 'Regina Rodriguez',
-        href: 'https://www.linkedin.com/in/regina-rodriguez-sharepoint-developer/'
+        href: 'https://www.linkedin.com/in/regina-rodriguez-m365-solutions/'
       },
       {
         type: 'github',
