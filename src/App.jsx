@@ -12,7 +12,8 @@ import InsightsSection from './components/InsightsSection';
 import ContactSection from './components/ContactSection';
 import { defaultLocale, portfolio, supportedLocales } from './data/portfolio';
 
-const LOCALE_STORAGE_KEY = 'regy-portfolio-locale';
+// The old key also stored automatic browser detection, even without a user choice.
+const LOCALE_STORAGE_KEY = 'regy-portfolio-preferred-locale';
 
 function updateMeta(selector, content) {
   const tag = document.querySelector(selector);
@@ -27,27 +28,28 @@ function getInitialLocale() {
     return defaultLocale;
   }
 
-  const savedLocale = window.localStorage.getItem(LOCALE_STORAGE_KEY);
-
-  if (savedLocale && supportedLocales.includes(savedLocale)) {
-    return savedLocale;
+  try {
+    const savedLocale = window.localStorage.getItem(LOCALE_STORAGE_KEY);
+    return supportedLocales.includes(savedLocale) ? savedLocale : defaultLocale;
+  } catch {
+    return defaultLocale;
   }
-
-  const browserLocale = window.navigator.language.toLowerCase();
-
-  if (browserLocale.startsWith('es')) {
-    return 'es';
-  }
-
-  return defaultLocale;
 }
 
 export default function App() {
   const [locale, setLocale] = useState(getInitialLocale);
   const content = portfolio[locale] || portfolio[defaultLocale];
 
+  function handleLocaleChange(nextLocale) {
+    setLocale(nextLocale);
+    try {
+      window.localStorage.setItem(LOCALE_STORAGE_KEY, nextLocale);
+    } catch {
+      // The switch still works when the browser blocks storage.
+    }
+  }
+
   useEffect(() => {
-    window.localStorage.setItem(LOCALE_STORAGE_KEY, locale);
     document.documentElement.lang = locale;
     document.title = content.meta.title;
 
@@ -55,6 +57,7 @@ export default function App() {
     updateMeta('meta[property="og:title"]', content.meta.title);
     updateMeta('meta[property="og:description"]', content.meta.description);
     updateMeta('meta[property="og:locale"]', locale === 'es' ? 'es_ES' : 'en_US');
+    updateMeta('meta[property="og:locale:alternate"]', locale === 'es' ? 'en_US' : 'es_ES');
     updateMeta('meta[name="twitter:title"]', content.meta.title);
     updateMeta('meta[name="twitter:description"]', content.meta.description);
   }, [content.meta.description, content.meta.title, locale]);
@@ -79,7 +82,7 @@ export default function App() {
       <Header
         items={content.navigation}
         locale={locale}
-        onLocaleChange={setLocale}
+        onLocaleChange={handleLocaleChange}
         ui={content.ui.header}
       />
 
