@@ -84,11 +84,7 @@ export default function App() {
       />
 
       <main id="main-content" className="relative z-10" tabIndex="-1">
-        <HeroSection
-          hero={content.hero}
-          visualDirection={content.visualDirection}
-          ui={content.ui.hero}
-        />
+        <HeroSection hero={content.hero} ui={content.ui.hero} />
         <AboutSection about={content.about} eyebrow={content.ui.sections.about} />
         <SkillsSection skills={content.skills} eyebrow={content.ui.sections.skills} />
         <ExperienceSection experience={content.experience} ui={content.ui.experience} />

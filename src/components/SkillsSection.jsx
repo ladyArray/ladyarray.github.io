@@ -6,44 +6,35 @@ export default function SkillsSection({ skills, eyebrow }) {
   return (
     <section id="skills" className="section-space">
       <div className="section-shell">
-        <SectionHeading
-          eyebrow={eyebrow}
-          title={skills.title}
-          description={skills.description}
-        />
+        <SectionHeading eyebrow={eyebrow} title={skills.title} />
 
-        <div className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+        <div className="mt-10 grid gap-5 md:grid-cols-2 xl:grid-cols-6">
           {skills.groups.map((group, index) => (
             <Reveal
-              key={group.title}
+              key={group.mark}
               delay={0.05 * index}
-              className={group.featured ? 'md:col-span-2 xl:col-span-2' : ''}
+              className={index < 2 ? 'xl:col-span-3' : 'md:last:col-span-2 xl:col-span-2'}
             >
               <InteractiveSurface
                 as="article"
                 className="panel h-full p-6 sm:p-7"
-                intensity={10}
-                lift={9}
+                intensity={8}
+                lift={6}
               >
-                <div className="flex items-start justify-between gap-4">
-                  <div>
-                    <p className="section-kicker">{group.label}</p>
-                    <h3 className="mt-4 text-2xl font-medium text-white">{group.title}</h3>
-                  </div>
-                  <div className="flex h-14 w-14 items-center justify-center rounded-2xl border border-white/10 bg-white/[0.05] font-display text-lg text-cobalt">
+                <div className="flex items-center gap-4">
+                  <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl border border-violet/25 bg-violet/10 font-display text-lg text-[#bba6ff]" aria-hidden="true">
                     {group.mark}
-                  </div>
+                  </span>
+                  <h3 className="text-xl font-medium leading-tight text-white sm:text-2xl">{group.title}</h3>
                 </div>
 
-                <p className="mt-5 max-w-xl text-base leading-7 text-mist">{group.copy}</p>
-
-                <div className="mt-6 flex flex-wrap gap-3">
+                <ul className="mt-6 flex flex-wrap gap-2">
                   {group.items.map((item) => (
-                    <span key={item} className="tag-chip px-3 py-1.5 text-sm">
+                    <li key={item} className="tag-chip px-3 py-1.5 text-sm text-ink/80">
                       <span>{item}</span>
-                    </span>
+                    </li>
                   ))}
-                </div>
+                </ul>
               </InteractiveSurface>
             </Reveal>
           ))}

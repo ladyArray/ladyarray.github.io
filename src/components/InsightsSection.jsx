@@ -6,7 +6,7 @@ export default function InsightsSection({ insights, ui }) {
   return (
     <section id="insights" className="section-space">
       <div className="section-shell">
-        <SectionHeading eyebrow={ui.eyebrow} title={insights.title} description={insights.description} />
+        <SectionHeading eyebrow={ui.eyebrow} title={insights.title} />
 
         <div className="mt-12 grid gap-6 md:grid-cols-3">
           {insights.items.map((item, index) => (

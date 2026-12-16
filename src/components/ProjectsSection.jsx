@@ -3,12 +3,11 @@ import Reveal from './Reveal';
 import SectionHeading from './SectionHeading';
 import InteractiveSurface from './InteractiveSurface';
 
-function ProjectPreview({ accent }) {
-  const [start, end] = accent;
-
+function ProjectPreview({ accent: [start, end], icon: Icon }) {
   return (
     <div
-      className="relative aspect-[1.18] overflow-hidden rounded-[1.7rem] border border-white/10"
+      aria-hidden="true"
+      className="relative grid min-h-36 place-items-center overflow-hidden rounded-[1.7rem] border border-white/10 sm:min-h-44"
       style={{
         background: `radial-gradient(circle at 18% 22%, ${start}55, transparent 30%), radial-gradient(circle at 78% 24%, ${end}50, transparent 32%), linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0)), linear-gradient(145deg, rgba(7,11,24,0.96), rgba(13,19,36,0.86))`
       }}
@@ -30,26 +29,14 @@ function ProjectPreview({ accent }) {
         <div className="absolute bottom-[18%] left-[18%] h-12 w-12 rounded-xl border border-white/10 bg-white/[0.04] transition duration-700 group-hover/project:-translate-y-1 group-hover/project:rotate-3" />
         <div className="absolute bottom-[20%] right-[16%] h-20 w-20 rounded-[1.4rem] border border-white/10 bg-white/[0.035] transition duration-700 group-hover/project:translate-y-1 group-hover/project:-rotate-3" />
       </div>
+      <div className="relative rounded-3xl border border-white/15 bg-slate-950/60 p-4 text-white backdrop-blur-md transition duration-500 group-hover/project:scale-105">
+        <Icon className="h-10 w-10" strokeWidth={1.5} />
+      </div>
     </div>
   );
 }
 
-function ProjectLink({ href, icon, children, muted = false }) {
-  const content = (
-    <>
-      {icon}
-      <span>{children}</span>
-    </>
-  );
-
-  if (!href) {
-    return (
-      <span className="inline-flex items-center gap-2 rounded-full border border-dashed border-white/12 px-4 py-2 text-sm text-mist/70">
-        {content}
-      </span>
-    );
-  }
-
+function ProjectLink({ href, icon: Icon, projectTitle, children, muted = false }) {
   return (
     <a
       href={href}
@@ -61,7 +48,8 @@ function ProjectLink({ href, icon, children, muted = false }) {
           : 'border border-cobalt/30 bg-cobalt/12 text-white hover:-translate-y-0.5 hover:border-cobalt/45 hover:bg-cobalt/18'
       }`}
     >
-      {content}
+      <Icon aria-hidden="true" className="h-4 w-4" />
+      <span>{children}<span className="sr-only"> {projectTitle}</span></span>
     </a>
   );
 }
@@ -70,11 +58,7 @@ export default function ProjectsSection({ projects, ui }) {
   return (
     <section id="projects" className="section-space">
       <div className="section-shell">
-        <SectionHeading
-          eyebrow={ui.eyebrow}
-          title={projects.title}
-          description={projects.description}
-        />
+        <SectionHeading eyebrow={ui.eyebrow} title={projects.title} />
 
         <div className="mt-12 grid gap-6 md:grid-cols-2">
           {projects.items.map((project, index) => (
@@ -89,8 +73,8 @@ export default function ProjectsSection({ projects, ui }) {
                 intensity={9}
                 lift={9}
               >
-                <div className={`grid gap-6 ${project.featured ? 'xl:grid-cols-[0.92fr_1.08fr]' : ''}`}>
-                  <ProjectPreview accent={project.accent} />
+                <div className={`grid h-full grid-rows-[auto_1fr] gap-6 ${project.featured ? 'lg:grid-cols-[0.92fr_1.08fr] lg:grid-rows-1' : ''}`}>
+                  <ProjectPreview accent={project.accent} icon={project.icon} />
 
                   <div className="flex flex-col">
                     <div className="flex flex-wrap items-center gap-3">
@@ -113,10 +97,6 @@ export default function ProjectsSection({ projects, ui }) {
                       ))}
                     </div>
 
-                    <p className="mt-6 text-sm leading-7 text-mist/80">
-                      <span className="text-white">{ui.roleLabel}:</span> {project.role}
-                    </p>
-
                     {project.impact ? (
                       <div className="mt-6 rounded-[1.3rem] border border-white/10 bg-white/[0.035] p-4">
                         <p className="text-[11px] uppercase tracking-[0.24em] text-cobalt/90">{ui.impactLabel}</p>
@@ -124,17 +104,15 @@ export default function ProjectsSection({ projects, ui }) {
                       </div>
                     ) : null}
 
-                    <div className="mt-7 flex flex-wrap gap-3">
-                      <ProjectLink href={project.links.repo} icon={<GitBranch className="h-4 w-4" />}>
+                    <div className="mt-auto flex flex-wrap gap-3 pt-7">
+                      <ProjectLink href={project.links.repo} icon={GitBranch} projectTitle={project.title}>
                         {ui.repositoryLabel}
                       </ProjectLink>
-                      <ProjectLink
-                        href={project.links.demo}
-                        icon={<ArrowUpRight className="h-4 w-4" />}
-                        muted
-                      >
-                        {project.links.demo ? ui.livePreviewLabel : ui.noDemoLabel}
-                      </ProjectLink>
+                      {project.links.demo && (
+                        <ProjectLink href={project.links.demo} icon={ArrowUpRight} projectTitle={project.title} muted>
+                          {ui.livePreviewLabel}
+                        </ProjectLink>
+                      )}
                     </div>
                   </div>
                 </div>

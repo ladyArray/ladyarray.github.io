@@ -1,40 +1,33 @@
+import { Blocks, Bot, GitPullRequest } from 'lucide-react';
 import Reveal from './Reveal';
 import SectionHeading from './SectionHeading';
 import InteractiveSurface from './InteractiveSurface';
+
+const icons = { agents: Bot, assets: Blocks, development: GitPullRequest };
 
 export default function InnovationSection({ innovation, ui }) {
   return (
     <section id="innovation" className="section-space">
       <div className="section-shell">
-        <SectionHeading
-          eyebrow={ui.eyebrow}
-          title={innovation.title}
-          description={innovation.description}
-        />
+        <SectionHeading eyebrow={ui.eyebrow} title={innovation.title} />
 
-        <div className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
-          {innovation.items.map((item, index) => (
-            <Reveal key={item.title} delay={0.04 * index}>
-              <InteractiveSurface as="article" className="panel h-full p-6" intensity={9} lift={8}>
-                <div className="flex items-start justify-between gap-4">
-                  <div>
-                    <p className="section-kicker">{item.focus}</p>
-                    <h3 className="mt-4 text-xl font-medium text-white">{item.title}</h3>
+        <div className="mt-10 grid gap-6 lg:grid-cols-3">
+          {innovation.items.map((item, index) => {
+            const Icon = icons[item.id];
+
+            return (
+              <Reveal key={item.id} delay={0.04 * index}>
+                <InteractiveSurface as="article" className="panel h-full p-6 sm:p-7" intensity={8} lift={6}>
+                  <div className="flex items-center gap-3 text-ice">
+                    <Icon className="h-5 w-5 shrink-0" aria-hidden="true" />
+                    <p className="text-xs uppercase tracking-[0.16em]">{item.status}</p>
                   </div>
-                  <span className="shrink-0 rounded-full border border-white/10 bg-white/[0.05] px-3 py-1 text-[10px] uppercase tracking-[0.2em] text-mist">
-                    {item.status}
-                  </span>
-                </div>
-
-                <p className="mt-5 text-base leading-7 text-mist">{item.contribution}</p>
-
-                <div className="mt-6 border-t border-white/10 pt-5">
-                  <p className="text-[11px] uppercase tracking-[0.22em] text-cobalt/90">{ui.scopeLabel}</p>
-                  <p className="mt-3 text-sm leading-6 text-mist/80">{item.scope}</p>
-                </div>
-              </InteractiveSurface>
-            </Reveal>
-          ))}
+                  <h3 className="mt-5 text-xl font-medium text-white">{item.title}</h3>
+                  <p className="mt-3 text-base leading-7 text-mist">{item.contribution}</p>
+                </InteractiveSurface>
+              </Reveal>
+            );
+          })}
         </div>
       </div>
     </section>
