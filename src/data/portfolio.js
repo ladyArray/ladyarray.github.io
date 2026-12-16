@@ -3,7 +3,7 @@ import { projectsEn } from './projects.js';
 import { portfolioEs } from './portfolio.es.js';
 
 export const supportedLocales = ['en', 'es'];
-export const defaultLocale = 'es';
+export const defaultLocale = 'en';
 
 const languageOptions = [
   { value: 'en', shortLabel: 'EN' },

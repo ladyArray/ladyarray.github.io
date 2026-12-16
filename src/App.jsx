@@ -30,10 +30,15 @@ function getInitialLocale() {
 
   try {
     const savedLocale = window.localStorage.getItem(LOCALE_STORAGE_KEY);
-    return supportedLocales.includes(savedLocale) ? savedLocale : defaultLocale;
+    if (supportedLocales.includes(savedLocale)) {
+      return savedLocale;
+    }
   } catch {
-    return defaultLocale;
+    // Browser language is still available when storage is blocked.
   }
+
+  const browserLocale = window.navigator.language?.split('-')[0].toLowerCase();
+  return supportedLocales.includes(browserLocale) ? browserLocale : defaultLocale;
 }
 
 export default function App() {
