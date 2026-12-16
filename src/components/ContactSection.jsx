@@ -1,4 +1,4 @@
-import { ArrowUpRight, FileText, GitBranch, Link2, Mail } from 'lucide-react';
+import { ArrowUpRight, Download, FileText, GitBranch, Link2, Mail } from 'lucide-react';
 import Reveal from './Reveal';
 import InteractiveSurface from './InteractiveSurface';
 
@@ -36,7 +36,9 @@ export default function ContactSection({ contact, ui }) {
               <div className="grid gap-4">
                 {contact.links.map((link) => {
                   const Icon = iconMap[link.type];
-                  const isMailLink = link.href?.startsWith('mailto:');
+                  const isResume = link.type === 'resume';
+                  const isExternal = link.href?.startsWith('https://');
+                  const ActionIcon = isResume ? Download : ArrowUpRight;
 
                   if (!link.href) {
                     return (
@@ -67,8 +69,9 @@ export default function ContactSection({ contact, ui }) {
                       key={link.type}
                       as="a"
                       href={link.href}
-                      target={isMailLink ? undefined : '_blank'}
-                      rel={isMailLink ? undefined : 'noreferrer'}
+                      download={isResume}
+                      target={isExternal ? '_blank' : undefined}
+                      rel={isExternal ? 'noreferrer' : undefined}
                       className="group rounded-[1.5rem] border border-white/10 bg-white/[0.04] p-5"
                       intensity={8}
                       lift={6}
@@ -83,7 +86,7 @@ export default function ContactSection({ contact, ui }) {
                             <p className="mt-1 text-base text-white">{link.value}</p>
                           </div>
                         </div>
-                        <ArrowUpRight className="h-5 w-5 text-mist transition duration-300 group-hover:text-white" />
+                        <ActionIcon className="h-5 w-5 text-mist transition duration-300 group-hover:text-white" />
                       </div>
                     </InteractiveSurface>
                   );

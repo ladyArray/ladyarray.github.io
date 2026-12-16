@@ -581,9 +581,9 @@ export const portfolioEs = {
       },
       {
         type: 'resume',
-        label: 'CV',
-        value: 'Solicitar versión actualizada',
-        href: 'mailto:regina.rguez.c@gmail.com?subject=CV%20-%20Regina%20Rodriguez'
+        label: 'PDF · Español',
+        value: 'Descargar CV',
+        href: '/cv/curriculum-m365-developer-regina-rodriguez-ES.pdf'
       },
       {
         type: 'linkedin',
